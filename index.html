@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EvraZuz</title>
+    <link rel="stylesheet" href="./css/index.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="shortcut icon"
+      href="./imgs/navabarlogo.svg"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+      html,
+      body {
+        overflow-x: hidden;
+        width: 100%;
+        min-width: 280px;
+      }
+      img {
+        max-width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="bg-cover w-full bg-white mb-10 z-50">
+      <div class="container px-4 md:px-6">
+        <div
+          class="flex flex-col sm:flex-row sm:gap-4 sm:items-end sm:justify-end p-1"
+        >
+          <a
+            class="text-[16px] sm:text-[18px] text-zinc-400 hover:text-zinc-500"
+            href=""
+            >Схема проезда</a
+          >
+          <a
+            class="flex gap-1 items-center text-[16px] sm:text-[18px] hover:text-zinc-500 text-zinc-400"
+            href=""
+            ><img src="./imgs/phone.svg" alt="" />+79227288288</a
+          >
+          <a
+            class="flex gap-1 items-center text-[16px] sm:text-[18px] hover:text-zinc-500 text-zinc-400 sm:flex"
+            href=""
+            ><img src="./imgs/phone.svg" alt="" />+73513790979</a
+          >
+        </div>
+        <div class="flex justify-between items-center py-2">
+          <div>
+            <img
+              class="hover:scale-95 transition-transform duration-600 w-32 sm:w-auto"
+              src="./imgs/bclogo.svg"
+              alt=""
+            />
+          </div>
+          <!-- Mobile menu button -->
+          <button id="mobile-menu-button" class="md:hidden flex items-center">
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16m-7 6h7"
+              ></path>
+            </svg>
+          </button>
+          <!-- Desktop menu -->
+          <ul class="hidden md:flex md:gap-6 lg:gap-10">
+            <a
+              class="text-[18px] lg:text-[20px] hover:text-zinc-700"
+              href="./index2.html"
+              >Курорт</a
+            >
+            <a
+              class="text-[18px] lg:text-[20px] hover:text-zinc-700"
+              href="./index3.html"
+              >Проживание</a
+            >
+            <a
+              class="text-[18px] lg:text-[20px] hover:text-zinc-700"
+              href="./index4.html"
+              >Услуги и тарифы</a
+            >
+            <a class="text-[18px] lg:text-[20px] hover:text-zinc-700" href=""
+              >Афиша</a
+            >
+            <a class="text-[18px] lg:text-[20px] hover:text-zinc-700" href=""
+              >Для бизнеса</a
+            >
+            <a class="text-[18px] lg:text-[20px] hover:text-zinc-700" href=""
+              >Купить онлайн</a
+            >
+          </ul>
+        </div>
+        <!-- Mobile menu (hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden">
+          <div
+            class="flex flex-col space-y-3 py-4 px-2 bg-white rounded-lg shadow-lg"
+          >
+            <a class="text-[18px] hover:text-zinc-700 py-2" href="./index2.html"
+              >Курорт</a
+            >
+            <a class="text-[18px] hover:text-zinc-700 py-2" href="./index3.html"
+              >Проживание</a
+            >
+            <a class="text-[18px] hover:text-zinc-700 py-2" href="./index4.html"
+              >Услуги и тарифы</a
+            >
+            <a class="text-[18px] hover:text-zinc-700 py-2" href="">Афиша</a>
+            <a class="text-[18px] hover:text-zinc-700 py-2" href=""
+              >Для бизнеса</a
+            >
+            <a class="text-[18px] hover:text-zinc-700 py-2" href=""
+              >Купить онлайн</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="mb-10">
+      <div class="container px-2 sm:px-4 md:px-6">
+        <div class="relative">
+          <img
+            src="./imgs/skateguy.png"
+            alt="Rasm"
+            class="w-full rounded-3xl"
+          />
+          <div
+            class="absolute inset-0 flex flex-col md:flex-row justify-between"
+          >
+            <div class="p-2 sm:p-4 md:p-10">
+              <h2
+                class="text-[18px] xs:text-[22px] sm:text-[36px] md:text-[42px] lg:text-[50px] text-white mb-1 sm:mb-2 md:mb-8 font-bold leading-13"
+              >
+                30 декабря в ЦАО "Евразия" <br class="hidden sm:block" />
+                состоится тестовое <br class="hidden sm:block" />
+                открытие 2 склона.
+              </h2>
+              <p
+                class="text-[14px] xs:text-[16px] sm:text-[20px] md:text-[24px] lg:text-[30px] text-white leading-9"
+              >
+                К новогодним праздникам уже подготовлено
+                <br class="hidden sm:block" />
+                5 больших склонов и учебная трасса,
+                <br class="hidden sm:block" />
+                а также тюбинговая горка.
+              </p>
+            </div>
+            <div class="hidden md:block p-4 md:p-7">
+              <div
+                class="w-[180px] lg:w-[236px] rounded-3xl h-[280px] lg:h-[330px] bg-white p-4"
+              >
+                <p
+                  class="flex items-center gap-1 text-[14px] mb-4 text-zinc-400 cursor-pointer hover:scale-95 transition-transform duration-600"
+                >
+                  <img
+                    src="./imgs/arrow.svg"
+                    alt=""
+                    class="w-4 sm:w-auto"
+                  />Свернуть
+                </p>
+                <p
+                  class="text-[16px] gap-1 text-zinc-600 font-medium mb-4 flex items-center hover:scale-95 transition-transform duration-600"
+                >
+                  <img
+                    src="./imgs/icon1.svg"
+                    alt=""
+                    class="w-4 sm:w-auto"
+                  />Веб-камеры
+                </p>
+                <p
+                  class="text-[16px] gap-1 text-zinc-600 font-medium mb-4 flex items-center hover:scale-95 transition-transform duration-600"
+                >
+                  <img
+                    src="./imgs/icon2.svg"
+                    alt=""
+                    class="w-4 sm:w-auto"
+                  />Канатные дороги
+                </p>
+                <p
+                  class="text-[16px] gap-1 text-zinc-600 font-medium mb-4 flex items-center hover:scale-95 transition-transform duration-600"
+                >
+                  <img
+                    src="./imgs/icon3.svg"
+                    alt=""
+                    class="w-4 sm:w-auto"
+                  />Билеты
+                </p>
+                <p
+                  class="text-[16px] gap-1 text-zinc-600 font-medium mb-4 flex items-center hover:scale-95 transition-transform duration-600"
+                >
+                  <img
+                    src="./imgs/icon4.svg"
+                    alt=""
+                    class="w-4 sm:w-auto"
+                  />Карта
+                </p>
+                <p
+                  class="text-[12px] gap-1 text-zinc-600 mb-2 hover:scale-95 transition-transform duration-600"
+                >
+                  Сегодня, sunday 15 января
+                </p>
+                <img
+                  class="hover:scale-95 transition-transform duration-600 w-6 sm:w-auto"
+                  src="./imgs/icon5.svg"
+                  alt=""
+                />
+                <p class="w-full h-[1px] bg-zinc-500">-10</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-20">
+      <div class="container px-2 sm:px-4 md:px-6">
+        <div class="mb-6 sm:mb-8">
+          <h1
+            class="text-[24px] xs:text-[28px] sm:text-[40px] lg:text-[50px] font-black text-sky-600 pt-2 sm:pt-2.5 pb-6 sm:pb-8"
+          >
+            Центр активного отдыха "Евразия"
+          </h1>
+        </div>
+        <div
+          class="bg-cover bg-center rounded-3xl px-3 py-8 sm:px-10 sm:py-16 lg:px-10 lg:py-24"
+          style="background-image: url('./imgs/snow1.png')"
+          data-aos="zoom-in"
+        >
+          <h3
+            class="text-white text-sm xs:text-base sm:text-lg lg:text-2xl font-medium max-w-lg leading-relaxed"
+          >
+            Мы рады приветствовать любителей активного отдыха в нашем
+            экологическом парке — самом динамично развивающемся горнолыжном
+            центре Урала!
+          </h3>
+        </div>
+      </div>
+    </section>
+    <!-- about end -->
+
+    <section class="mb-16">
+      <div class="container px-2 sm:px-4 md:px-6">
+        <div
+          class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 sm:mb-16 gap-4"
+        >
+          <h1
+            class="text-xl xs:text-2xl sm:text-3xl lg:text-5xl font-black text-blue-500"
+          >
+            Акции и спец предложения
+          </h1>
+          <button
+            class="delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 bg-blue-500 text-white px-6 xs:px-8 sm:px-12 py-2 xs:py-3 sm:py-4 rounded-lg font-medium hover:bg-blue-700 transition text-sm xs:text-base"
+          >
+            Посмотреть все
+          </button>
+        </div>
+        <div
+          class="grid grid-cols-1 lg:grid-cols-2 gap-4 xs:gap-6 sm:gap-8 lg:gap-12 mb-8"
+        >
+          <div
+            class="bg-cover bg-center rounded-3xl p-4 xs:p-6 sm:p-8 text-white min-h-[250px] xs:min-h-[300px] sm:min-h-[350px] lg:min-h-110"
+            style="background-image: url(./imgs/snow2.png)"
+            data-aos="fade-up"
+            data-aos-duration="3000"
+          >
+            <h1
+              class="text-xl xs:text-2xl sm:text-3xl lg:text-4xl font-black mb-3 xs:mb-4 sm:mb-6 max-w-sm"
+            >
+              30 декабря в ЦАО "Евразия" состоится тестовое открытие 2 склона.
+            </h1>
+            <p class="text-sm xs:text-base sm:text-lg lg:text-xl w-100">
+              К новогодним праздникам уже подготовлено 5 больших склонов и
+              учебная трасса, а также тюбинговая горка.
+            </p>
+          </div>
+          <div
+            class="bg-cover bg-center rounded-3xl p-4 xs:p-6 sm:p-8 text-white min-h-[250px] xs:min-h-[300px] sm:min-h-[350px] lg:min-h-110"
+            style="background-image: url(./imgs/snow2.png)"
+            data-aos="fade-up"
+            data-aos-duration="3000"
+          >
+            <h1
+              class="text-xl xs:text-2xl sm:text-3xl lg:text-4xl font-black mb-3 xs:mb-4 sm:mb-6 max-w-sm"
+            >
+              30 декабря в ЦАО "Евразия" состоится тестовое открытие 2 склона.
+            </h1>
+            <p class="text-sm xs:text-base sm:text-lg lg:text-xl w-100">
+              К новогодним праздникам уже подготовлено 5 больших склонов и
+              учебная трасса, а также тюбинговая горка.
+            </p>
+          </div>
+          <div
+            class="bg-cover bg-center rounded-3xl min-h-[200px] xs:min-h-[250px] sm:min-h-[300px] lg:h-110"
+            style="background-image: url(./imgs/snow3.png)"
+            data-aos="fade-up"
+            data-aos-duration="3000"
+          ></div>
+          <div
+            class="bg-cover bg-center rounded-3xl p-4 xs:p-6 sm:p-8 text-white min-h-[200px] xs:min-h-[250px] sm:min-h-[300px] lg:h-110"
+            style="background-image: url(./imgs/snow4.png)"
+            data-aos="fade-up"
+            data-aos-duration="3000"
+          >
+            <h1
+              class="text-xl xs:text-2xl sm:text-2xl lg:text-3xl font-black mb-3 xs:mb-4 sm:mb-6 max-w-sm"
+            >
+              BBQ площадки
+            </h1>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- main end -->
+
+    <section class="mb-16">
+      <div class="container px-2 sm:px-4 md:px-6">
+        <div
+          class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 sm:mb-8 lg:mb-12 gap-4"
+        >
+          <h1
+            class="text-xl xs:text-2xl sm:text-3xl lg:text-5xl font-black text-blue-500"
+          >
+            Афиша
+          </h1>
+          <button
+            class="delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 bg-blue-500 text-white px-6 xs:px-8 sm:px-12 py-2 xs:py-3 sm:py-4 rounded-lg font-medium hover:bg-blue-700 transition text-sm xs:text-base"
+          >
+            Посмотреть все
+          </button>
+        </div>
+        <div class="flex flex-col lg:flex-row gap-4 xs:gap-6 sm:gap-8">
+          <div
+            class="bg-cover bg-center rounded-3xl min-h-[200px] xs:min-h-[250px] sm:min-h-[300px] lg:h-110 lg:w-1/2"
+            style="background-image: url(./imgs/snow5.png)"
+            data-aos="fade-up"
+            data-aos-duration="3000"
+          ></div>
+          <div
+            class="bg-cover bg-center rounded-3xl min-h-[200px] xs:min-h-[250px] sm:min-h-[300px] lg:h-110 lg:w-1/2"
+            style="background-image: url(./imgs/snow6.png)"
+            data-aos="fade-up"
+            data-aos-duration="3000"
+          ></div>
+        </div>
+      </div>
+    </section>
+    <!-- media end -->
+
+    <section class="mb-16">
+      <div class="container px-2 sm:px-4 md:px-6">
+        <div
+          class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 sm:mb-8 lg:mb-12 gap-4"
+        >
+          <h1
+            class="text-xl xs:text-2xl sm:text-3xl lg:text-5xl font-black text-blue-500"
+          >
+            Новости
+          </h1>
+          <button
+            class="delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 bg-blue-500 text-white px-6 xs:px-8 sm:px-12 py-2 xs:py-3 sm:py-4 rounded-lg font-medium hover:bg-blue-700 transition text-sm xs:text-base"
+          >
+            Посмотреть все
+          </button>
+        </div>
+        <div class="flex flex-col lg:flex-row gap-4 xs:gap-6 sm:gap-8">
+          <div
+            class="bg-cover bg-center rounded-3xl p-4 xs:p-6 sm:p-8 text-white min-h-[200px] xs:min-h-[250px] sm:min-h-[300px] lg:h-110 lg:w-1/2 flex items-start"
+            style="background-image: url(./imgs/snow7.png)"
+          >
+            <h1
+              class="text-lg xs:text-xl sm:text-2xl lg:text-4xl xl:text-5xl font-black text-left"
+            >
+              Состоялось первенство России по сноуборду в дисциплине Big-Air
+            </h1>
+          </div>
+          <div
+            class="bg-cover bg-center rounded-3xl p-4 xs:p-6 sm:p-8 text-white min-h-[200px] xs:min-h-[250px] sm:min-h-[300px] lg:h-110 lg:w-1/2 flex items-start"
+            style="background-image: url(./imgs/snow8.png)"
+          >
+            <h1
+              class="text-lg xs:text-xl sm:text-2xl lg:text-4xl xl:text-5xl font-black text-left"
+            >
+              Всероссийские соревнования по сноуборду в городе Куса
+            </h1>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end -->
+
+    <div class="flex justify-center items-center gap-2 xs:gap-3 mb-16">
+      <img
+        src="./imgs/icon6.svg"
+        alt=""
+        class="w-6 xs:w-8 sm:w-auto hover:scale-90 transition-transform duration-600"
+      />
+      <img
+        src="./imgs/icon7.svg"
+        alt=""
+        class="w-6 xs:w-8 sm:w-auto hover:scale-90 transition-transform duration-600"
+      />
+      <img
+        src="./imgs/icon8.svg"
+        alt=""
+        class="w-6 xs:w-8 sm:w-auto hover:scale-90 transition-transform duration-600"
+      />
+    </div>
+
+    <!-- footer -->
+    <footer class="bg-gray-200 py-6 sm:py-8">
+      <div
+        class="max-w-[1290px] mx-auto px-3 xs:px-4 sm:px-5 flex flex-col gap-6 sm:gap-8 lg:gap-14"
+      >
+        <div
+          class="flex flex-col sm:flex-row justify-between items-center gap-4 xs:gap-6 sm:gap-8"
+        >
+          <div class="logo-top">
+            <img
+              src="imgs/bclogo.svg"
+              alt=""
+              class="w-28 xs:w-32 sm:w-auto"
+            />
+          </div>
+          <div
+            class="flex flex-col sm:flex-row gap-3 xs:gap-4 text-gray-500 text-[14px] xs:text-[16px] sm:text-[18px]"
+          >
+            <p class="flex hover:text-gray-700">Схема проезда</p>
+            <p class="flex items-center hover:text-gray-700">
+              <img
+                src="./imgs/phone.svg"
+                alt=""
+                class="w-4 sm:w-auto"
+              />+79227288288
+            </p>
+            <p class="flex items-center hover:text-gray-700 sm:flex">
+              <img
+                src="./imgs/phone.svg"
+                alt=""
+                class="w-4 sm:w-auto"
+              />+79227288288
+            </p>
+          </div>
+        </div>
+        <div
+          class="flex flex-col lg:flex-row justify-between gap-6 xs:gap-8 lg:gap-10"
+        >
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 xs:gap-8 lg:gap-16"
+          >
+            <ul
+              class="space-y-2 xs:space-y-3 sm:space-y-4 text-[14px] xs:text-[16px] sm:text-[18px]"
+            >
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600">Услуги</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600">Трассы</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600">Кафе</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600"
+                  >Гостиница</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600"
+                  >О комплексе</a
+                >
+              </li>
+            </ul>
+            <ul
+              class="space-y-2 xs:space-y-3 sm:space-y-4 text-[14px] xs:text-[16px] sm:text-[18px]"
+            >
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600"
+                  >Новости</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600">Тарифы</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600">Прокат</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600"
+                  >Акции и туры</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600"
+                  >Цены на услуги</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600"
+                  >Схема проезда</a
+                >
+              </li>
+            </ul>
+            <ul
+              class="space-y-2 xs:space-y-3 sm:space-y-4 text-[14px] xs:text-[16px] sm:text-[18px]"
+            >
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600"
+                  >Проживание</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600"
+                  >Забронировать номер</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600">Туры</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600">Детям</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600">Акции</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-500 hover:text-gray-600"
+                  >Веб-камеры</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div
+            class="flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-6 xs:gap-8 lg:gap-12"
+          >
+            <ul class="space-y-1 xs:space-y-2 sm:space-y-3">
+              <li
+                class="text-base xs:text-lg sm:text-xl font-bold text-gray-700"
+              >
+                Режим работы:
+              </li>
+              <li class="text-xs xs:text-sm max-w-40 text-gray-500">
+                Пн-пт: 10.00-21.00
+              </li>
+              <li class="text-xs xs:text-sm max-w-40 text-gray-500">
+                Сб-вс 9.00-21.00
+              </li>
+            </ul>
+            <ul class="space-y-1 xs:space-y-2 sm:space-y-3">
+              <li
+                class="text-base xs:text-lg sm:text-xl font-bold text-gray-700"
+              >
+                Контакты
+              </li>
+              <li class="text-xs xs:text-sm max-w-sm">
+                <p
+                  class="text-[10px] xs:text-[12px] w-full sm:w-45 text-gray-500"
+                >
+                  Всесезонный центр спорта и отдыха - находится в рекреационной
+                  зоне на границе с заповедниками «Таганай» и «Зюраткуль» всего
+                  в 30 минутах езды от Златоуста, и в 1,5 часах от Челябинска.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      AOS.init();
+
+      document.addEventListener("DOMContentLoaded", function () {
+        const mobileMenuButton = document.getElementById("mobile-menu-button");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        if (mobileMenuButton && mobileMenu) {
+          mobileMenuButton.addEventListener("click", function () {
+            mobileMenu.classList.toggle("hidden");
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
